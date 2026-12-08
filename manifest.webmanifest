@@ -1,0 +1,32 @@
+{
+ "name": "Dr Manoj Shah Dental Care",
+ "short_name": "Dr Manoj Shah Dental Care",
+ "description": "Book dental appointments at Dr Manoj Shah Dental Care, Malviya Nagar, Jaipur",
+ "start_url": "index.html",
+ "display": "standalone",
+ "background_color": "#06261f",
+ "theme_color": "#06261f",
+ "icons": [
+  {
+   "src": "assets/img/logo-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "assets/img/logo-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Book appointment",
+   "url": "book-appointment.html"
+  },
+  {
+   "name": "Services",
+   "url": "services.html"
+  }
+ ]
+}
